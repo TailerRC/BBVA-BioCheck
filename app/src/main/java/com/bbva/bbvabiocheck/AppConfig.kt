@@ -4,7 +4,7 @@ object AppConfig {
     // Infraestructura (Gateway Experience + etapa de despliegue)
     const val BASE_URL = "https://hecnohcvhe.execute-api.us-east-2.amazonaws.com/prod"
 
-    // Contratos URI (separados del ambiente)
+    // Contratos URI (separados del ambiente
     const val CUSTOMER_URI = "/Customer/{dni}"
     const val RETRIEVE_URI = "/party-authentication/v1.0/{partyauthenticationid}/biometric/{biometricid}/retrieve"
 
